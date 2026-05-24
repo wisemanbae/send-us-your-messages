@@ -1,0 +1,214 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: radial-gradient(circle, #f57ea0, #f7f7ff);
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 650px;
+
+  background: white;
+
+  border-radius: 20px;
+
+  padding: 24px;
+
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  color: #f57ea0;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+p {
+  color: #f57ea0;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.form-area {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  margin-bottom: 20px;
+}
+
+input,
+textarea {
+  width: 100%;
+
+  border: 2px solid #f57ea0;
+
+  border-radius: 14px;
+
+  padding: 14px;
+
+  font-size: 16px;
+
+  outline: none;
+
+  color: #f57ea0;
+
+  transition: 0.2s;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #f57ea0;
+  opacity: 0.7;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #ff4f87;
+
+  transform: scale(1.01);
+}
+
+textarea {
+  min-height: 130px;
+
+  resize: none;
+}
+
+button {
+  border: none;
+
+  border-radius: 14px;
+
+  padding: 14px;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  background: #f57ea0;
+
+  color: white;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #ff4f87;
+
+  transform: translateY(-2px);
+}
+
+.area-messages {
+  border: 2px dashed #f57ea0;
+
+  border-radius: 16px;
+
+  min-height: 180px;
+
+  padding: 16px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 14px;
+}
+
+.empty-text {
+  color: #f57ea0;
+
+  text-align: center;
+
+  margin-top: 40px;
+}
+
+.card-message {
+  width: 100%;
+
+  background: #fff6f9;
+
+  border: 1px solid #f57ea0;
+
+  border-radius: 16px;
+
+  padding: 16px;
+
+  animation: muncul 0.3s ease;
+}
+
+.card-message p {
+  margin: 6px 0;
+
+  color: #f57ea0;
+
+  text-align: left;
+
+  line-height: 1.5;
+}
+
+@keyframes muncul {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+
+  .container {
+    padding: 18px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+}
+
+.reply-btn {
+  margin-top: 10px;
+}
+
+.reply-area {
+  margin-top: 12px;
+}
+
+.reply-input {
+  min-height: 70px;
+}
+
+.kirim-reply {
+  margin-top: 8px;
+}
+
+.reply-card {
+  background: white;
+  border: 1px solid #f57ea0;
+  border-radius: 12px;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.reply-card p {
+  color: #f57ea0;
+  text-align: left;
+  margin: 0;
+}

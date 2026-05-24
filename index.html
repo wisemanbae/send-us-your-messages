@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css" />
+  <title>Menfess</title>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Send us your messages</h1>
+    <p>ketik pesan mu dibawah ini!</p>
+
+    <div class="form-area">
+
+      <input
+        type="text"
+        id="input-pengirim"
+        placeholder="Nama pengirim"
+      />
+
+      <input
+        type="text"
+        id="input-penerima"
+        placeholder="Nama penerima"
+      />
+
+      <textarea
+        id="input-pesan"
+        placeholder="ketik isi hati mu disini!"
+      ></textarea>
+
+      <button id="btn-kirim">
+        send
+      </button>
+
+    </div>
+
+    <div id="area-messages" class="area-messages">
+
+      <p class="empty-text">
+        Belum ada pesan masuk
+      </p>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
